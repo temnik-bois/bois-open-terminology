@@ -1,0 +1,10 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+SPDX-License-Identifier: CC-BY-4.0
+Official license URL: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt the documentation under the terms of CC BY 4.0,
+including attribution to the author/steward and indication of changes.
+
+This documentation license does not authorize false endorsement, impersonation,
+or private monopolization of the base open terminology BOIS/BORIS/SIMA/EGO.

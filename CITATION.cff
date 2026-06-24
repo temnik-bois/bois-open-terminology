@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "BOIS/BORIS/SIMA/EGO Open Terminology and Anti-Monopolization Package"
+message: "If you use this package or terminology, cite it as open terminology documentation."
+type: dataset
+authors:
+  - name: "[AUTHOR / STEWARD NAME]"
+version: "v1.0.0"
+date-released: "2026-06-19"
+license: "CC-BY-4.0"
+keywords:
+  - BOIS
+  - BORIS
+  - SIMA
+  - EGO
+  - open terminology
+  - defensive publication
+  - trademark anti-monopolization
+repository-code: "[REPOSITORY URL]"
+url: "[ARCHIVE OR DOI URL]"
